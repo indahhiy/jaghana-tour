@@ -108,7 +108,12 @@ export default function HeritageSection() {
                                 <button
                                     key={item.key}
                                     onMouseEnter={() => setActiveIndex(index)}
-                                    onClick={() => setActiveIndex(index)}
+                                    onClick={() => {
+                                        setActiveIndex(index);
+                                        if (typeof window !== "undefined" && window.innerWidth < 1024) {
+                                            document.getElementById("heritage-detail")?.scrollIntoView({ behavior: "smooth" });
+                                        }
+                                    }}
                                     className={`group flex w-full items-center gap-5 rounded-xl border p-4 text-left transition ${isActive
                                         ? "border-[#8C5A3C]/40 bg-[#8C5A3C] text-[#FFF8F0] shadow-md shadow-[#8C5A3C]/10"
                                         : "border-[#ead7c6] bg-[#fffaf4]/70 text-[#4B2E2B] hover:-translate-y-0.5 hover:bg-white/80"
@@ -157,11 +162,12 @@ export default function HeritageSection() {
                     </motion.div>
 
                     <motion.div
+                        id="heritage-detail"
                         initial={{ opacity: 0, x: 24 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, margin: "-80px" }}
                         transition={{ duration: 0.7, delay: 0.1 }}
-                        className="relative min-h-[500px] overflow-hidden rounded-2xl border border-[#ead7c6] bg-[#fffaf4] shadow-lg"
+                        className="relative min-h-[500px] overflow-hidden rounded-2xl border border-[#ead7c6] bg-[#fffaf4] shadow-lg scroll-mt-24"
                     >
                         <AnimatePresence mode="wait">
                             <motion.div

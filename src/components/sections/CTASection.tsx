@@ -26,7 +26,7 @@ export default function CTASection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.7 }}
-                className="relative z-10 mx-auto max-w-5xl overflow-hidden rounded-2xl bg-[#4B2E2B] p-8 text-center shadow-xl md:p-14"
+                className="relative z-10 mx-auto max-w-5xl overflow-hidden rounded-2xl bg-[#4B2E2B] p-6 text-center shadow-xl sm:p-10 md:p-14"
             >
                 <div className="absolute left-[-80px] top-[-80px] h-56 w-56 rounded-full bg-[#C08552]/10 blur-3xl" />
                 <div className="absolute bottom-[-80px] right-[-80px] h-72 w-72 rounded-full bg-[#FFF8F0]/5 blur-3xl" />

@@ -84,7 +84,7 @@ export default function ExperiencesSection() {
                     </motion.p>
                 </div>
 
-                <div className="grid auto-rows-[220px] gap-5 md:grid-cols-4">
+                <div className="grid auto-rows-auto gap-5 md:grid-cols-4 md:auto-rows-[220px]">
                     {experiences.map((item, index) => {
                         const Icon = item.icon;
 

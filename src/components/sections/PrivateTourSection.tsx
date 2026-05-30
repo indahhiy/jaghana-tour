@@ -38,7 +38,7 @@ export default function PrivateTourSection() {
             <div className="relative z-10 mx-auto max-w-7xl">
                 <div className="overflow-hidden rounded-2xl bg-[#4B2E2B]">
                     <div className="grid lg:grid-cols-2">
-                        <div className="p-10 md:p-14">
+                        <div className="p-6 sm:p-10 md:p-14">
                             <p className="mb-4 text-sm font-bold uppercase tracking-[0.35em] text-[#C08552]">
                                 {t("eyebrow")}
                             </p>
@@ -60,7 +60,7 @@ export default function PrivateTourSection() {
                             </a>
                         </div>
 
-                        <div className="grid gap-5 p-10 md:p-14">
+                        <div className="grid gap-5 p-6 sm:p-10 md:p-14">
                             {features.map((feature, index) => {
                                 const Icon = feature.icon;
 
