@@ -1,0 +1,365 @@
+{
+    "nav": {
+        "heritage": "Warisan",
+        "routes": "Rute",
+        "experiences": "Pengalaman",
+        "pricing": "Harga"
+    },
+    "metadata": {
+        "title": "Jaghana Tour - Walking Tour Yogyakarta & Pengalaman Budaya",
+        "description": "Temukan cerita autentik, sejarah lokal, dan warisan budaya Yogyakarta yang hidup bersama walking tour terpandu Jaghana Tour."
+    },
+    "hero": {
+        "badge": "Sejak 2023",
+        "title1": "Jelajahi Jogja Lewat",
+        "highlight": "Cerita",
+        "title2": ", Jalanan, dan Warisan Budaya",
+        "description": "Jaghana Tour mengajak wisatawan mengenal Yogyakarta melalui walking tour, sejarah lokal, budaya, dan pengalaman yang bermakna.",
+        "bookTour": "Pesan Tur",
+        "exploreRoutes": "Lihat Rute",
+        "guide": "Pemandu Warisan Budaya Jogja",
+        "routes": "Rute",
+        "start": "Mulai",
+        "tour": "Tur"
+    },
+    "about": {
+        "eyebrow": "Tentang Jaghana",
+        "title": "Kami percaya Jogja paling indah dipahami dengan berjalan pelan.",
+        "description1": "Jaghana Tour lahir pada tahun 2023 sebagai walking tour berbasis di Yogyakarta yang memperkenalkan sejarah, budaya, kampung kota, dan cerita lokal melalui pengalaman berjalan kaki.",
+        "description2": "Bersama Jaghana Tour, wisatawan tidak hanya melihat tempat bersejarah, tetapi juga membaca makna di balik jalan, bangunan, tradisi, batik, dan kehidupan warga yang membentuk identitas Jogja.",
+        "card1Title": "Founded in 2023",
+        "card1Desc": "Berawal dari kecintaan pada sejarah dan cerita lokal Yogyakarta.",
+        "card2Title": "Local Storytelling",
+        "card2Desc": "Mengenalkan Jogja lewat narasi yang hangat, ringan, dan bermakna.",
+        "card3Title": "Living Heritage",
+        "card3Desc": "Menghubungkan tempat bersejarah dengan budaya yang masih hidup hari ini."
+    },
+    "routes": {
+        "eyebrow": "Rute Unggulan",
+        "title": "Tiga rute, tiga wajah Jogja yang berbeda.",
+        "description": "Pilih rute walking tour untuk mengenal Jogja dari sisi sejarah, budaya, kampung kota, dan cerita lokal.",
+        "duration": "2–3 Jam",
+        "startFrom": "Mulai dari IDR 35K",
+        "cta": "Lihat Rute",
+        "kotagede": {
+            "title": "Kotagede Heritage Walk",
+            "subtitle": "Jejak Mataram dan Kampung Perak",
+            "description": "Menyusuri kawasan Kotagede, lorong tradisional, peninggalan Mataram, masjid tua, dan cerita kerajinan perak."
+        },
+        "prawirotaman": {
+            "title": "Prawirotaman Urban Culture Walk",
+            "subtitle": "Kampung Turis dan Budaya Urban",
+            "description": "Membaca perubahan Prawirotaman sebagai ruang kreatif, kawasan penginapan, kafe, dan pertemuan budaya lokal-global."
+        },
+        "pakualaman": {
+            "title": "Pakualaman Royal Heritage Walk",
+            "subtitle": "Warisan Kerajaan dan Diplomasi",
+            "description": "Mengenal Pakualaman melalui cerita kerajaan, arsitektur, kolonialisme, dan kehidupan budaya di sekitarnya."
+        }
+    },
+    "whyJaghana": {
+        "eyebrow": "Kenapa Jaghana?",
+        "title": "Bukan sekadar jalan-jalan, tapi cara baru memahami Jogja.",
+        "description": "Setiap rute dirancang untuk membawa kamu lebih dekat dengan sejarah, budaya, warga, dan cerita yang hidup di balik tempat-tempat Jogja.",
+        "items": {
+            "storytelling": {
+                "title": "Cerita Lokal yang Hangat",
+                "description": "Kami menyampaikan sejarah dengan bahasa yang ringan, dekat, dan mudah dipahami."
+            },
+            "smallGroup": {
+                "title": "Pengalaman Lebih Personal",
+                "description": "Walking tour terasa lebih intim, santai, dan memberi ruang untuk bertanya."
+            },
+            "heritage": {
+                "title": "Sudut Pandang Heritage",
+                "description": "Setiap tempat dibaca melalui sejarah, arsitektur, budaya, dan kehidupan hari ini."
+            },
+            "bilingual": {
+                "title": "Siap Bahasa Indonesia & Inggris",
+                "description": "Cocok untuk wisatawan lokal, internasional, mahasiswa, dan komunitas."
+            }
+        }
+    },
+    "heritage": {
+        "eyebrow": "Cerita Warisan",
+        "title": "Di balik setiap sudut Jogja, ada cerita yang menunggu untuk dibaca.",
+        "description": "Jaghana Tour menghubungkan rute walking tour dengan narasi sejarah, budaya, dan identitas Yogyakarta.",
+        "cta": "Baca Cerita",
+        "items": {
+            "jogja": {
+                "title": "Sejarah Jogja",
+                "subtitle": "Kota budaya, kerajaan, pendidikan, dan kehidupan masyarakat.",
+                "description": "Yogyakarta menyimpan perjalanan panjang sebagai pusat budaya Jawa, kerajaan, seni, pendidikan, dan tradisi yang terus hidup."
+            },
+            "axis": {
+                "title": "Sumbu Filosofi",
+                "subtitle": "Garis imajiner yang menyimpan makna hidup masyarakat Jawa.",
+                "description": "Sumbu Filosofi Yogyakarta memperlihatkan hubungan manusia, alam, spiritualitas, dan harmoni dalam tata ruang budaya Jawa."
+            },
+            "kotagede": {
+                "title": "Kotagede",
+                "subtitle": "Jejak Mataram, lorong tua, dan kampung perak.",
+                "description": "Kotagede dikenal sebagai kawasan bersejarah yang menyimpan jejak Mataram, permukiman tradisional, masjid tua, dan kerajinan perak."
+            },
+            "prawirotaman": {
+                "title": "Prawirotaman",
+                "subtitle": "Ruang urban, kreatif, dan pertemuan budaya.",
+                "description": "Prawirotaman memperlihatkan sisi Jogja yang lebih urban melalui penginapan, kafe, komunitas kreatif, dan interaksi lokal-global."
+            },
+            "pakualaman": {
+                "title": "Pakualaman",
+                "subtitle": "Warisan kerajaan, diplomasi, dan sejarah kota.",
+                "description": "Pakualaman membawa cerita tentang kerajaan, kolonialisme, arsitektur, dan identitas budaya yang membentuk Yogyakarta."
+            }
+        }
+    },
+    "experiences": {
+        "eyebrow": "Pengalaman",
+        "title": "Bukan hanya melihat Jogja, tapi merasakannya lebih dekat.",
+        "description": "Setiap perjalanan bersama Jaghana dirancang untuk menghadirkan pengalaman yang hangat, interaktif, dan penuh cerita.",
+        "items": {
+            "walking": {
+                "title": "Walking Tour",
+                "description": "Menyusuri jalan, gang, kampung, dan kawasan bersejarah dengan tempo santai."
+            },
+            "storytelling": {
+                "title": "Historical Storytelling",
+                "description": "Mendengar kisah sejarah Jogja melalui narasi yang ringan, dekat, dan mudah dipahami."
+            },
+            "batik": {
+                "title": "Batik Experience",
+                "description": "Pada beberapa rute atau event, peserta dapat mencoba pengalaman membatik secara langsung."
+            },
+            "local": {
+                "title": "Local Neighborhood",
+                "description": "Melihat kehidupan warga, ruang kota, tradisi, dan detail kecil yang sering terlewat."
+            },
+            "private": {
+                "title": "Private Group",
+                "description": "Cocok untuk keluarga, teman, mahasiswa, komunitas, atau kebutuhan khusus."
+            },
+            "photo": {
+                "title": "Photo Moment",
+                "description": "Menemukan sudut-sudut menarik untuk mengabadikan suasana heritage Jogja."
+            }
+        }
+    },
+    "gallery": {
+        "eyebrow": "Galeri",
+        "title": "Momen kecil dari jalanan, cerita, dan budaya Jogja.",
+        "description": "Beberapa potongan suasana dari rute walking tour, pengalaman membatik, kampung heritage, dan perjalanan bersama Jaghana.",
+        "items": {
+            "kotagede": "Lorong Kotagede",
+            "batik": "Pengalaman Membatik",
+            "prawirotaman": "Suasana Prawirotaman",
+            "pakualaman": "Jejak Pakualaman",
+            "walking": "Walking Tour",
+            "heritage": "Detail Heritage"
+        }
+    },
+    "testimonials": {
+        "eyebrow": "Kata Mereka",
+        "title": "Cerita dari mereka yang pernah berjalan bersama Jaghana.",
+        "description": "Beberapa kesan dari peserta yang mengikuti walking tour, mengenal sejarah, dan melihat Jogja dari sudut yang lebih dekat.",
+        "items": {
+            "ayu": {
+                "name": "Ayu",
+                "role": "Local Traveler",
+                "text": "Tur ini bikin aku melihat Jogja dengan cara yang berbeda. Ceritanya hangat, jalurnya nyaman, dan banyak detail kecil yang sebelumnya nggak pernah aku sadari."
+            },
+            "daniel": {
+                "name": "Daniel",
+                "role": "International Visitor",
+                "text": "A thoughtful walking tour. It helped me understand Yogyakarta beyond the usual tourist spots, especially through local stories and heritage details."
+            },
+            "raka": {
+                "name": "Raka",
+                "role": "Student",
+                "text": "Penjelasannya ringan tapi tetap berisi. Cocok banget buat yang suka sejarah tapi nggak mau suasana tur yang terlalu kaku."
+            },
+            "mira": {
+                "name": "Mira",
+                "role": "Community Participant",
+                "text": "Aku suka karena tournya terasa personal. Kita bisa tanya banyak hal, jalan santai, dan benar-benar menikmati suasana kampung."
+            },
+            "sarah": {
+                "name": "Sarah",
+                "role": "Culture Enthusiast",
+                "text": "The route felt intimate and meaningful. I enjoyed how history, architecture, and everyday life were connected in a simple way."
+            }
+        }
+    },
+    "privateTour": {
+        "eyebrow": "Private Tour",
+        "title": "Ingin pengalaman yang lebih personal?",
+        "description": "Kami juga membuka private walking tour yang dapat disesuaikan dengan kebutuhan kelompok, komunitas, sekolah, kampus, perusahaan, maupun tamu internasional.",
+        "button": "Diskusikan Private Tour",
+        "features": {
+            "custom": {
+                "title": "Rute Fleksibel",
+                "description": "Pilih rute yang paling sesuai dengan minat dan kebutuhan kelompok."
+            },
+            "group": {
+                "title": "Untuk Berbagai Kelompok",
+                "description": "Cocok untuk keluarga, sekolah, kampus, komunitas, maupun perusahaan."
+            },
+            "language": {
+                "title": "Indonesia & English",
+                "description": "Tur dapat disampaikan dalam Bahasa Indonesia maupun Bahasa Inggris."
+            }
+        }
+    },
+    "pricing": {
+        "eyebrow": "Harga",
+        "title": "Mulai jalan bersama Jaghana dari IDR 35K.",
+        "description": "Harga dibuat fleksibel sesuai jenis tour, rute, dan kebutuhan peserta. Untuk event tertentu, Jaghana juga membuka konsep Pay As You Wish.",
+        "publicTour": {
+            "title": "Public Walking Tour",
+            "price": "IDR 35K",
+            "label": "mulai dari / orang",
+            "description": "Cocok untuk peserta individu atau kelompok kecil yang ingin bergabung dalam jadwal public tour.",
+            "features": {
+                "route": "Pilihan rute Kotagede, Prawirotaman, atau Pakualaman",
+                "story": "Historical storytelling",
+                "duration": "Durasi sekitar 2–3 jam"
+            },
+            "button": "Pesan Public Tour"
+        },
+        "privateTour": {
+            "title": "Private Tour",
+            "price": "Custom",
+            "label": "sesuai kebutuhan",
+            "description": "Untuk keluarga, komunitas, sekolah, kampus, perusahaan, atau tamu internasional.",
+            "features": {
+                "route": "Rute dan jadwal fleksibel",
+                "language": "Bahasa Indonesia / Inggris",
+                "group": "Cocok untuk kebutuhan khusus"
+            },
+            "button": "Diskusikan Private Tour"
+        },
+        "note": "Pay As You Wish tersedia pada event tertentu."
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Pertanyaan yang sering ditanyakan sebelum ikut tour.",
+        "description": "Beberapa jawaban singkat supaya kamu lebih mudah menentukan rute dan jenis tour yang sesuai.",
+        "items": {
+            "language": {
+                "question": "Apakah tour tersedia dalam Bahasa Inggris?",
+                "answer": "Ya. Jaghana Tour dapat menggunakan Bahasa Indonesia maupun Bahasa Inggris, terutama untuk private tour atau peserta internasional."
+            },
+            "duration": {
+                "question": "Berapa lama durasi walking tour?",
+                "answer": "Rata-rata durasi tour sekitar 2–3 jam, tergantung rute, jumlah peserta, dan aktivitas tambahan seperti membatik."
+            },
+            "price": {
+                "question": "Apakah harganya selalu IDR 35K?",
+                "answer": "Harga public walking tour mulai dari IDR 35K. Untuk private tour, harga dapat menyesuaikan kebutuhan. Pada event tertentu juga tersedia konsep Pay As You Wish."
+            },
+            "private": {
+                "question": "Apakah bisa request private tour?",
+                "answer": "Bisa. Private tour tersedia untuk keluarga, teman, sekolah, kampus, komunitas, perusahaan, atau tamu internasional."
+            },
+            "batik": {
+                "question": "Apakah semua tour ada pengalaman membatik?",
+                "answer": "Tidak selalu. Pengalaman membatik tersedia pada rute atau event tertentu. Kamu bisa menanyakan jadwal dan ketersediaannya sebelum booking."
+            },
+            "booking": {
+                "question": "Bagaimana cara booking tour?",
+                "answer": "Kamu bisa booking melalui WhatsApp atau Instagram Jaghana Tour. Pilih rute, tanggal, jumlah peserta, dan jenis tour yang kamu inginkan."
+            }
+        }
+    },
+    "cta": {
+        "eyebrow": "Siap Jalan?",
+        "title": "Yuk, jelajahi Jogja lewat cerita bersama Jaghana.",
+        "description": "Pilih rute walking tour, tentukan tanggal, dan hubungi kami untuk booking public tour atau private tour.",
+        "button": "Booking via WhatsApp",
+        "secondary": "Lihat Rute"
+    },
+    "footer": {
+        "description": "Jaghana Tour adalah walking tour berbasis di Yogyakarta yang mengenalkan sejarah, budaya, dan cerita lokal Jogja.",
+        "navigation": "Navigasi",
+        "social": "Sosial Media",
+        "contact": "Kontak",
+        "rights": "Seluruh hak cipta dilindungi.",
+        "links": {
+            "about": "Tentang",
+            "routes": "Rute",
+            "heritage": "Warisan",
+            "pricing": "Harga",
+            "faq": "FAQ"
+        }
+    },
+    "routeDetail": {
+        "back": "Kembali ke Beranda",
+        "label": "Detail Rute",
+        "duration": "Durasi",
+        "durationValue": "2–3 Jam",
+        "price": "Harga",
+        "priceValue": "Mulai IDR 35K",
+        "language": "Bahasa",
+        "languageValue": "ID / EN",
+        "routeMap": "Peta Rute",
+        "routeMapDesc": "Lihat gambaran rute walking tour sebelum kamu ikut berjalan bersama Jaghana.",
+        "highlights": "Highlight Perjalanan",
+        "learn": "Yang Akan Kamu Pelajari",
+        "book": "Booking via WhatsApp",
+        "routes": {
+            "kotagede": {
+                "title": "Kotagede Heritage Walk",
+                "subtitle": "Menyusuri jejak Mataram, lorong tua, dan kampung perak Kotagede.",
+                "description": "Rute Kotagede membawa kamu mengenal salah satu kawasan bersejarah di Yogyakarta melalui cerita Mataram, arsitektur tradisional, masjid tua, makam kerajaan, dan kehidupan kampung yang masih hidup.",
+                "stops": [
+                    "Lorong Tradisional Kotagede",
+                    "Masjid Gedhe Mataram",
+                    "Makam Raja Mataram",
+                    "Kampung Perak",
+                    "Rumah dan tembok heritage"
+                ],
+                "learnItems": [
+                    "Sejarah awal Mataram Islam",
+                    "Arsitektur dan tata kampung Jawa",
+                    "Tradisi kerajinan perak Kotagede",
+                    "Hubungan ruang heritage dan kehidupan warga"
+                ]
+            },
+            "prawirotaman": {
+                "title": "Prawirotaman Urban Culture Walk",
+                "subtitle": "Membaca sisi urban Jogja lewat kampung turis, kafe, seni, dan budaya lokal-global.",
+                "description": "Rute Prawirotaman memperlihatkan perubahan kawasan dari kampung menjadi ruang wisata urban yang mempertemukan warga lokal, wisatawan, penginapan, kafe, seni, dan komunitas kreatif.",
+                "stops": [
+                    "Jalan utama Prawirotaman",
+                    "Kampung dan gang sekitar",
+                    "Area kafe dan guesthouse",
+                    "Ruang kreatif lokal",
+                    "Spot budaya urban Jogja"
+                ],
+                "learnItems": [
+                    "Perubahan kawasan wisata urban",
+                    "Interaksi lokal dan internasional",
+                    "Ekonomi kreatif di Prawirotaman",
+                    "Wajah modern Jogja tanpa meninggalkan kampung"
+                ]
+            },
+            "pakualaman": {
+                "title": "Pakualaman Royal Heritage Walk",
+                "subtitle": "Mengenal sejarah kerajaan, diplomasi, dan identitas budaya Pakualaman.",
+                "description": "Rute Pakualaman mengajak kamu memahami sisi lain sejarah Yogyakarta melalui kawasan kerajaan, arsitektur, kolonialisme, diplomasi, dan kehidupan budaya di sekitar Puro Pakualaman.",
+                "stops": [
+                    "Area Puro Pakualaman",
+                    "Bangunan heritage sekitar",
+                    "Ruang kota Pakualaman",
+                    "Jejak kolonial",
+                    "Kawasan budaya sekitar"
+                ],
+                "learnItems": [
+                    "Sejarah Kadipaten Pakualaman",
+                    "Relasi kerajaan dan kolonialisme",
+                    "Arsitektur kawasan heritage",
+                    "Identitas budaya Yogyakarta"
+                ]
+            }
+        }
+    }
+}

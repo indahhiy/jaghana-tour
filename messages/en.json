@@ -1,0 +1,365 @@
+{
+    "nav": {
+        "heritage": "Heritage",
+        "routes": "Routes",
+        "experiences": "Experiences",
+        "pricing": "Pricing"
+    },
+    "metadata": {
+        "title": "Jaghana Tour - Yogyakarta Walking Tour & Cultural Experiences",
+        "description": "Discover the authentic stories, local history, and living heritage of Yogyakarta with Jaghana Tour's guided walking tours."
+    },
+    "hero": {
+        "badge": "Since 2023",
+        "title1": "Explore Jogja Through",
+        "highlight": "Stories",
+        "title2": ", Streets, and Living Heritage",
+        "description": "Jaghana Tour invites travelers to discover Yogyakarta through walking tours, local history, culture, and meaningful experiences.",
+        "bookTour": "Book a Tour",
+        "exploreRoutes": "Explore Routes",
+        "guide": "Your Jogja Heritage Guide",
+        "routes": "Routes",
+        "start": "Start",
+        "tour": "Tour"
+    },
+    "about": {
+        "eyebrow": "About Jaghana",
+        "title": "We believe Jogja is best understood by walking slowly.",
+        "description1": "Jaghana Tour was founded in 2023 as a Yogyakarta-based walking tour that introduces history, culture, urban neighborhoods, and local stories through meaningful walking experiences.",
+        "description2": "With Jaghana Tour, travelers do not only visit historical places. They discover meanings behind streets, buildings, traditions, batik, and everyday life that shape Jogja’s identity.",
+        "card1Title": "Founded in 2023",
+        "card1Desc": "Started from a love for Yogyakarta’s history and local stories.",
+        "card2Title": "Local Storytelling",
+        "card2Desc": "Introducing Jogja through warm, simple, and meaningful narratives.",
+        "card3Title": "Living Heritage",
+        "card3Desc": "Connecting historical places with cultural practices that still live today."
+    },
+    "routes": {
+        "eyebrow": "Featured Routes",
+        "title": "Three routes, three faces of Jogja.",
+        "description": "Choose a walking tour route to explore Jogja’s history, culture, neighborhoods, and local stories.",
+        "duration": "2–3 Hours",
+        "startFrom": "From IDR 35K",
+        "cta": "See Routes",
+        "kotagede": {
+            "title": "Kotagede Heritage Walk",
+            "subtitle": "Footprints of Mataram and Silver Village",
+            "description": "Exploring the Kotagede area, traditional alleys, Mataram remnants, old mosque, and stories of silverware crafts."
+        },
+        "prawirotaman": {
+            "title": "Prawirotaman Urban Culture Walk",
+            "subtitle": "Tourist Village and Urban Culture",
+            "description": "Reading the transformation of Prawirotaman as a creative space, accommodation area, cafes, and meeting point of local–global cultures."
+        },
+        "pakualaman": {
+            "title": "Pakualaman Royal Heritage Walk",
+            "subtitle": "Royal Heritage and Diplomacy",
+            "description": "Learning about Pakualaman through stories of the kingdom, architecture, colonialism, and surrounding cultural life."
+        }
+    },
+    "whyJaghana": {
+        "eyebrow": "Why Jaghana?",
+        "title": "More than just walking, it’s a new way to understand Jogja.",
+        "description": "Each route is designed to bring you closer to Jogja’s history, culture, people, and living stories.",
+        "items": {
+            "storytelling": {
+                "title": "Warm Local Storytelling",
+                "description": "We share history in simple, relatable, and meaningful narratives."
+            },
+            "smallGroup": {
+                "title": "More Personal Experience",
+                "description": "Walking tours feel intimate, relaxed, and encourage questions."
+            },
+            "heritage": {
+                "title": "Heritage Perspective",
+                "description": "Every place is explored through its history, architecture, culture, and modern life."
+            },
+            "bilingual": {
+                "title": "Ready in Indonesian & English",
+                "description": "Perfect for local tourists, international travelers, students, and communities."
+            }
+        }
+    },
+    "heritage": {
+        "eyebrow": "Heritage Stories",
+        "title": "Behind every corner of Jogja, there is a story waiting to be read.",
+        "description": "Jaghana Tour connects walking tour routes with historical narratives, cultural meanings, and Yogyakarta’s identity.",
+        "cta": "Read Story",
+        "items": {
+            "jogja": {
+                "title": "History of Jogja",
+                "subtitle": "A city of culture, royalty, education, and everyday life.",
+                "description": "Yogyakarta holds a long journey as a center of Javanese culture, royal history, arts, education, and living traditions."
+            },
+            "axis": {
+                "title": "The Philosophical Axis",
+                "subtitle": "An imaginary line carrying the meaning of Javanese life.",
+                "description": "The Philosophical Axis of Yogyakarta reflects the relationship between humans, nature, spirituality, and harmony in Javanese spatial culture."
+            },
+            "kotagede": {
+                "title": "Kotagede",
+                "subtitle": "Mataram legacy, old alleys, and silver village.",
+                "description": "Kotagede is known as a historical area preserving Mataram traces, traditional settlements, old mosque, and silver craftsmanship."
+            },
+            "prawirotaman": {
+                "title": "Prawirotaman",
+                "subtitle": "Urban space, creative culture, and cultural encounters.",
+                "description": "Prawirotaman reveals a more urban side of Jogja through guesthouses, cafés, creative communities, and local-global interactions."
+            },
+            "pakualaman": {
+                "title": "Pakualaman",
+                "subtitle": "Royal heritage, diplomacy, and city history.",
+                "description": "Pakualaman brings stories of royalty, colonial history, architecture, and cultural identity that shape Yogyakarta."
+            }
+        }
+    },
+    "experiences": {
+        "eyebrow": "Experiences",
+        "title": "More than seeing Jogja—it’s about feeling it more closely.",
+        "description": "Every journey with Jaghana is designed to deliver warm, interactive experiences filled with stories.",
+        "items": {
+            "walking": {
+                "title": "Walking Tour",
+                "description": "Strolling through streets, alleys, kampung, and heritage areas at a relaxed pace."
+            },
+            "storytelling": {
+                "title": "Historical Storytelling",
+                "description": "Listening to Jogja’s history through warm, simple, and easy-to-understand narratives."
+            },
+            "batik": {
+                "title": "Batik Experience",
+                "description": "On selected routes or events, participants can enjoy hands-on batik experiences."
+            },
+            "local": {
+                "title": "Local Neighborhood",
+                "description": "Discovering local life, urban spaces, traditions, and small details often overlooked."
+            },
+            "private": {
+                "title": "Private Group",
+                "description": "Perfect for families, friends, students, communities, or special requirements."
+            },
+            "photo": {
+                "title": "Photo Moment",
+                "description": "Finding interesting spots to capture the atmosphere of Jogja’s heritage."
+            }
+        }
+    },
+    "gallery": {
+        "eyebrow": "Gallery",
+        "title": "Small moments from Jogja’s streets, stories, and culture.",
+        "description": "A glimpse of walking routes, batik experience, heritage neighborhoods, and meaningful journeys with Jaghana.",
+        "items": {
+            "kotagede": "Kotagede Alleys",
+            "batik": "Batik Experience",
+            "prawirotaman": "Prawirotaman Vibes",
+            "pakualaman": "Pakualaman Traces",
+            "walking": "Walking Tour",
+            "heritage": "Heritage Details"
+        }
+    },
+    "testimonials": {
+        "eyebrow": "Testimonials",
+        "title": "Stories from people who have walked with Jaghana.",
+        "description": "A few impressions from participants who joined the walking tour, discovered history, and experienced Jogja from a closer perspective.",
+        "items": {
+            "ayu": {
+                "name": "Ayu",
+                "role": "Local Traveler",
+                "text": "This tour made me see Jogja in a different way. The stories felt warm, the route was comfortable, and I noticed small details I had never seen before."
+            },
+            "daniel": {
+                "name": "Daniel",
+                "role": "International Visitor",
+                "text": "A thoughtful walking tour. It helped me understand Yogyakarta beyond the usual tourist spots, especially through local stories and heritage details."
+            },
+            "raka": {
+                "name": "Raka",
+                "role": "Student",
+                "text": "The explanation was simple but meaningful. Perfect for anyone who enjoys history without wanting the tour to feel too formal."
+            },
+            "mira": {
+                "name": "Mira",
+                "role": "Community Participant",
+                "text": "I liked how personal the tour felt. We could ask questions, walk slowly, and truly enjoy the neighborhood atmosphere."
+            },
+            "sarah": {
+                "name": "Sarah",
+                "role": "Culture Enthusiast",
+                "text": "The route felt intimate and meaningful. I enjoyed how history, architecture, and everyday life were connected in a simple way."
+            }
+        }
+    },
+    "privateTour": {
+        "eyebrow": "Private Tour",
+        "title": "Looking for a more personal experience?",
+        "description": "We also offer private walking tours tailored for communities, schools, universities, companies, families, and international visitors.",
+        "button": "Discuss Private Tour",
+        "features": {
+            "custom": {
+                "title": "Flexible Routes",
+                "description": "Choose the route that best matches your interests and goals."
+            },
+            "group": {
+                "title": "For Various Groups",
+                "description": "Suitable for families, schools, universities, communities, and companies."
+            },
+            "language": {
+                "title": "Indonesia & English",
+                "description": "Tours are available in both Indonesian and English."
+            }
+        }
+    },
+    "pricing": {
+        "eyebrow": "Pricing",
+        "title": "Public Walking Tour starts from IDR 35K.",
+        "description": "Prices are designed to be flexible according to tour type, route, and participant needs. For certain events, Jaghana also opens a Pay As You Wish concept.",
+        "publicTour": {
+            "title": "Public Walking Tour",
+            "price": "IDR 35K",
+            "label": "starting from / person",
+            "description": "Suitable for individuals or small groups who want to join the public tour schedule.",
+            "features": {
+                "route": "Choice of Kotagede, Prawirotaman, or Pakualaman routes",
+                "story": "Historical storytelling",
+                "duration": "Approximately 2–3 hours"
+            },
+            "button": "Book Public Tour"
+        },
+        "privateTour": {
+            "title": "Private Tour",
+            "price": "Custom",
+            "label": "based on needs",
+            "description": "For families, communities, schools, universities, companies, or international visitors.",
+            "features": {
+                "route": "Flexible routes and schedules",
+                "language": "Indonesian / English",
+                "group": "Suitable for special needs"
+            },
+            "button": "Discuss Private Tour"
+        },
+        "note": "Pay As You Wish is available for selected events."
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Common questions before joining the tour.",
+        "description": "A few quick answers to help you choose the right route and tour type.",
+        "items": {
+            "language": {
+                "question": "Is the tour available in English?",
+                "answer": "Yes. Jaghana Tour can be delivered in Indonesian or English, especially for private tours or international participants."
+            },
+            "duration": {
+                "question": "How long does the walking tour take?",
+                "answer": "Most tours take around 2–3 hours, depending on the route, number of participants, and additional activities such as batik experience."
+            },
+            "price": {
+                "question": "Is the price always IDR 35K?",
+                "answer": "Public walking tours start from IDR 35K. Private tour pricing may vary depending on your needs. Pay As You Wish is also available on selected events."
+            },
+            "private": {
+                "question": "Can I request a private tour?",
+                "answer": "Yes. Private tours are available for families, friends, schools, universities, communities, companies, or international guests."
+            },
+            "batik": {
+                "question": "Does every tour include batik experience?",
+                "answer": "Not always. Batik experience is available on selected routes or events. You can ask about the schedule and availability before booking."
+            },
+            "booking": {
+                "question": "How do I book a tour?",
+                "answer": "You can book via WhatsApp or Instagram Jaghana Tour. Choose your route, date, number of participants, and preferred tour type."
+            }
+        }
+    },
+    "cta": {
+        "eyebrow": "Ready to Walk?",
+        "title": "Explore Jogja through stories with Jaghana.",
+        "description": "Choose your walking tour route, pick a date, and contact us to book a public or private tour.",
+        "button": "Book via WhatsApp",
+        "secondary": "Explore Routes"
+    },
+    "footer": {
+        "description": "Jaghana Tour is a Yogyakarta-based walking tour that introduces Jogja through history, culture, and local stories.",
+        "navigation": "Navigation",
+        "social": "Social Media",
+        "contact": "Contact",
+        "rights": "All rights reserved.",
+        "links": {
+            "about": "About",
+            "routes": "Routes",
+            "heritage": "Heritage",
+            "pricing": "Pricing",
+            "faq": "FAQ"
+        }
+    },
+    "routeDetail": {
+        "back": "Back to Home",
+        "label": "Route Detail",
+        "duration": "Duration",
+        "durationValue": "2–3 Hours",
+        "price": "Price",
+        "priceValue": "Start from IDR 35K",
+        "language": "Language",
+        "languageValue": "ID / EN",
+        "routeMap": "Route Map",
+        "routeMapDesc": "See the walking tour route overview before joining Jaghana.",
+        "highlights": "Trip Highlights",
+        "learn": "What You Will Learn",
+        "book": "Book via WhatsApp",
+        "routes": {
+            "kotagede": {
+                "title": "Kotagede Heritage Walk",
+                "subtitle": "Walk through Mataram traces, old alleys, and Kotagede’s silver village.",
+                "description": "The Kotagede route introduces one of Yogyakarta’s historical neighborhoods through stories of Mataram, traditional architecture, old mosque, royal cemetery, and living local community.",
+                "stops": [
+                    "Traditional alleys of Kotagede",
+                    "Masjid Gedhe Mataram",
+                    "Royal cemetery of Mataram",
+                    "Silver village",
+                    "Heritage houses and old walls"
+                ],
+                "learnItems": [
+                    "Early history of Islamic Mataram",
+                    "Javanese neighborhood structure",
+                    "Kotagede silver craftsmanship",
+                    "Relationship between heritage space and local life"
+                ]
+            },
+            "prawirotaman": {
+                "title": "Prawirotaman Urban Culture Walk",
+                "subtitle": "Read Jogja’s urban side through tourist village, cafés, arts, and local-global culture.",
+                "description": "The Prawirotaman route shows how a neighborhood transforms into an urban tourism area where local residents, travelers, guesthouses, cafés, arts, and creative communities meet.",
+                "stops": [
+                    "Main street of Prawirotaman",
+                    "Nearby alleys and neighborhood",
+                    "Café and guesthouse area",
+                    "Local creative spaces",
+                    "Urban culture spots"
+                ],
+                "learnItems": [
+                    "Transformation of urban tourism area",
+                    "Local and international encounters",
+                    "Creative economy in Prawirotaman",
+                    "Modern Jogja while keeping neighborhood identity"
+                ]
+            },
+            "pakualaman": {
+                "title": "Pakualaman Royal Heritage Walk",
+                "subtitle": "Discover royal history, diplomacy, and cultural identity of Pakualaman.",
+                "description": "The Pakualaman route helps you understand another layer of Yogyakarta’s history through royal space, architecture, colonial traces, diplomacy, and cultural life around Puro Pakualaman.",
+                "stops": [
+                    "Puro Pakualaman area",
+                    "Surrounding heritage buildings",
+                    "Pakualaman urban space",
+                    "Colonial traces",
+                    "Nearby cultural area"
+                ],
+                "learnItems": [
+                    "History of Kadipaten Pakualaman",
+                    "Royal and colonial relations",
+                    "Heritage area architecture",
+                    "Yogyakarta cultural identity"
+                ]
+            }
+        }
+    }
+}
